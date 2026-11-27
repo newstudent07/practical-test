@@ -1,0 +1,50 @@
+A university wants to develop a student ranking system to identify meritorius students. write a program to store the roll number, name and marks of n students using arrays. perform the  following questions
+display the details of all students.
+sort the students according to their marks in descending order using bubble sort
+Enter number of students: 3
+
+Enter details of student 1:
+Enter Roll Number: 101
+Enter Name: Rahul
+Enter Marks: 75
+
+Enter details of student 2:
+Enter Roll Number: 102
+Enter Name: Amit
+Enter Marks: 90
+
+Enter details of student 3:
+Enter Roll Number: 103
+Enter Name: Priya
+Enter Marks: 85
+
+--- Student Details ---
+
+Roll Number: 101
+Name: Rahul
+Marks: 75.00
+
+Roll Number: 102
+Name: Amit
+Marks: 90.00
+
+Roll Number: 103
+Name: Priya
+Marks: 85.00
+
+--- Student Ranking (Highest Marks First) ---
+
+Rank: 1
+Roll Number: 102
+Name: Amit
+Marks: 90.00
+
+Rank: 2
+Roll Number: 103
+Name: Priya
+Marks: 85.00
+
+Rank: 3
+Roll Number: 101
+Name: Rahul
+Marks: 75.00

@@ -1,0 +1,14 @@
+a university wants to organise department codes in a hierarchical structure for effiecient searching.
+write a program to construct a binary search tree using department codes. perform the following operation.
+insert N department codes into bst
+find the minimum department codes in the bst 
+output 
+Enter number of department codes: 5
+
+Enter department code: 50
+Enter department code: 30
+Enter department code: 70
+Enter department code: 20
+Enter department code: 40
+
+Minimum department code = 20
